@@ -1,0 +1,33 @@
+{
+  "name": "na-estrada-de-2026",
+  "version": "1.0.0",
+  "description": "Na Estrada de 2026: A Viagem do Ano - Vídeo animado de fim de ano em Remotion",
+  "private": true,
+  "scripts": {
+    "sync-assets": "node scripts/sync-assets.mjs",
+    "generate-audio": "python3 scripts/generate-audio.py",
+    "dev": "npm run sync-assets && remotion studio",
+    "render": "npm run sync-assets && remotion render src/index.ts Video-02 out/NaEstradaDe2026-V2.mp4 --codec=h264",
+    "render:v1": "npm run sync-assets && remotion render src/index.ts Video-01 out/NaEstradaDe2026-V1.mp4 --codec=h264",
+    "build": "npm run sync-assets && remotion bundle",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/bundler": "^4.0.250",
+    "@remotion/cli": "^4.0.250",
+    "@remotion/google-fonts": "^4.0.250",
+    "@remotion/tailwind": "^4.0.250",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.250"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.17",
+    "typescript": "^5.7.2"
+  }
+}
