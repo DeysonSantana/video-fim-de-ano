@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T21:13:49.312Z",
+  "generatedAt": "2026-12-16T21:49:20.846Z",
   "characters": {
     "bruno": null,
     "shirley": null,
@@ -351,7 +351,16 @@
   "audio": {
     "trilha": {
       "alegre": "audio/trilha/alegre.mp3",
-      "suave": "audio/trilha/suave.mp3"
+      "suave": "audio/trilha/suave.mp3",
+      "bahia-dinamica": "audio/trilha/bahia-dinamica.mp3",
+      "v5-sitcom": "audio/trilha/v5-sitcom.mp3",
+      "v5-carnaval": "audio/trilha/v5-carnaval.mp3",
+      "v5-chase": "audio/trilha/v5-chase.mp3",
+      "v5-forro": "audio/trilha/v5-forro.mp3",
+      "v5-tiptoe": "audio/trilha/v5-tiptoe.mp3",
+      "v5-bossa": "audio/trilha/v5-bossa.mp3",
+      "v5-emocao": "audio/trilha/v5-emocao.mp3",
+      "v5-festa": "audio/trilha/v5-festa.mp3"
     },
     "sfx": {
       "manobra": "audio/sfx/manobra.mp3",
@@ -364,7 +373,13 @@
       "plim": "audio/sfx/plim.mp3",
       "trombone": "audio/sfx/trombone.mp3",
       "risadas": "audio/sfx/risadas.mp3",
-      "fogos": "audio/sfx/fogos.mp3"
+      "fogos": "audio/sfx/fogos.mp3",
+      "sirene_pf": "audio/sfx/sirene_pf.mp3",
+      "pop": "audio/sfx/pop.mp3",
+      "record_scratch": "audio/sfx/record_scratch.mp3",
+      "apito_carnaval": "audio/sfx/apito_carnaval.mp3",
+      "boing": "audio/sfx/boing.mp3",
+      "ba_dum_tss": "audio/sfx/ba_dum_tss.mp3"
     },
     "falas": {
       "seu_edson": null,

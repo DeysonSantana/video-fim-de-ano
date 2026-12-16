@@ -29,10 +29,56 @@ import { Cena10NovembroV2 } from './v2/scenes/Cena10NovembroV2';
 import { Cena11DezembroV2 } from './v2/scenes/Cena11DezembroV2';
 import { Cena12EncerramentoV2 } from './v2/scenes/Cena12EncerramentoV2';
 
+import { SCENE_DURATIONS_V3, TOTAL_DURATION_FRAMES_V3, VideoRootV3 } from './v3/VideoRootV3';
+import { TOTAL_DURATION_FRAMES_V4, VideoRootV4 } from './v4/VideoRootV4';
+import { TOTAL_DURATION_FRAMES_V5, VideoRootV5 } from './v5/VideoRootV5';
+import { V3Cena01Abertura } from './v3/scenes/V3Cena01Abertura';
+import { V3Cena02Fevereiro } from './v3/scenes/V3Cena02Fevereiro';
+import { V3Cena03MarcoAbril } from './v3/scenes/V3Cena03MarcoAbril';
+import { V3Cena04Maio } from './v3/scenes/V3Cena04Maio';
+import { V3Cena05Junho } from './v3/scenes/V3Cena05Junho';
+import { V3Cena06SeuMiguel } from './v3/scenes/V3Cena06SeuMiguel';
+import { V3Cena07JulhoAgosto } from './v3/scenes/V3Cena07JulhoAgosto';
+import { V3Cena08Setembro } from './v3/scenes/V3Cena08Setembro';
+import { V3Cena09Outubro } from './v3/scenes/V3Cena09Outubro';
+import { V3Cena10Novembro } from './v3/scenes/V3Cena10Novembro';
+import { V3Cena11Dezembro } from './v3/scenes/V3Cena11Dezembro';
+import { V3Cena12Encerramento } from './v3/scenes/V3Cena12Encerramento';
+
 export const RemotionRoot: React.FC = () => {
   return (
     <>
-      {/* Nova Versão Principal (mais lenta, fotos em destaque, sem spoiler, áudio completo) */}
+      {/* Nova Versão 05: 8 Trilhas Caricatas/Sitcom por Mês + Elenco 100% Completo */}
+      <Composition
+        id="Video-05"
+        component={VideoRootV5}
+        durationInFrames={TOTAL_DURATION_FRAMES_V5}
+        fps={30}
+        width={1920}
+        height={1080}
+      />
+
+      {/* Versão 04 Salva */}
+      <Composition
+        id="Video-04"
+        component={VideoRootV4}
+        durationInFrames={TOTAL_DURATION_FRAMES_V4}
+        fps={30}
+        width={1920}
+        height={1080}
+      />
+
+      {/* Versão 03 Salva */}
+      <Composition
+        id="Video-03"
+        component={VideoRootV3}
+        durationInFrames={TOTAL_DURATION_FRAMES_V3}
+        fps={30}
+        width={1920}
+        height={1080}
+      />
+
+      {/* Versão 02 Salva */}
       <Composition
         id="Video-02"
         component={VideoRootV2}
@@ -42,7 +88,7 @@ export const RemotionRoot: React.FC = () => {
         height={1080}
       />
 
-      {/* Versão Original Salva */}
+      {/* Versão 01 Original Salva */}
       <Composition
         id="Video-01"
         component={VideoRoot}
@@ -51,6 +97,21 @@ export const RemotionRoot: React.FC = () => {
         width={1920}
         height={1080}
       />
+
+      <Folder name="Cenas-V3">
+        <Composition id="V3-Cena01-Abertura" component={V3Cena01Abertura} durationInFrames={SCENE_DURATIONS_V3.cena01} fps={30} width={1920} height={1080} />
+        <Composition id="V3-Cena02-Fevereiro" component={V3Cena02Fevereiro} durationInFrames={SCENE_DURATIONS_V3.cena02} fps={30} width={1920} height={1080} />
+        <Composition id="V3-Cena03-MarcoAbril" component={V3Cena03MarcoAbril} durationInFrames={SCENE_DURATIONS_V3.cena03} fps={30} width={1920} height={1080} />
+        <Composition id="V3-Cena04-Maio" component={V3Cena04Maio} durationInFrames={SCENE_DURATIONS_V3.cena04} fps={30} width={1920} height={1080} />
+        <Composition id="V3-Cena05-Junho" component={V3Cena05Junho} durationInFrames={SCENE_DURATIONS_V3.cena05} fps={30} width={1920} height={1080} />
+        <Composition id="V3-Cena06-SeuMiguel" component={V3Cena06SeuMiguel} durationInFrames={SCENE_DURATIONS_V3.cena06} fps={30} width={1920} height={1080} />
+        <Composition id="V3-Cena07-JulhoAgosto" component={V3Cena07JulhoAgosto} durationInFrames={SCENE_DURATIONS_V3.cena07} fps={30} width={1920} height={1080} />
+        <Composition id="V3-Cena08-Setembro" component={V3Cena08Setembro} durationInFrames={SCENE_DURATIONS_V3.cena08} fps={30} width={1920} height={1080} />
+        <Composition id="V3-Cena09-Outubro" component={V3Cena09Outubro} durationInFrames={SCENE_DURATIONS_V3.cena09} fps={30} width={1920} height={1080} />
+        <Composition id="V3-Cena10-Novembro" component={V3Cena10Novembro} durationInFrames={SCENE_DURATIONS_V3.cena10} fps={30} width={1920} height={1080} />
+        <Composition id="V3-Cena11-Dezembro" component={V3Cena11Dezembro} durationInFrames={SCENE_DURATIONS_V3.cena11} fps={30} width={1920} height={1080} />
+        <Composition id="V3-Cena12-Encerramento" component={V3Cena12Encerramento} durationInFrames={SCENE_DURATIONS_V3.cena12} fps={30} width={1920} height={1080} />
+      </Folder>
 
       <Folder name="Cenas-V2">
         <Composition id="V2-Cena01-Abertura" component={Cena01AberturaV2} durationInFrames={SCENE_DURATIONS_V2.cena01} fps={30} width={1920} height={1080} />

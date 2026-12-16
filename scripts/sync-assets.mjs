@@ -71,7 +71,19 @@ const SUB_EVENT_KEYS = [
 ];
 
 const AUDIO_SLOTS = {
-  trilha: ['alegre', 'suave'],
+  trilha: [
+    'alegre',
+    'suave',
+    'bahia-dinamica',
+    'v5-sitcom',
+    'v5-carnaval',
+    'v5-chase',
+    'v5-forro',
+    'v5-tiptoe',
+    'v5-bossa',
+    'v5-emocao',
+    'v5-festa',
+  ],
   sfx: [
     'manobra',
     'buzina',
@@ -84,6 +96,12 @@ const AUDIO_SLOTS = {
     'trombone',
     'risadas',
     'fogos',
+    'sirene_pf',
+    'pop',
+    'record_scratch',
+    'apito_carnaval',
+    'boing',
+    'ba_dum_tss',
   ],
   falas: ['seu_edson', 'seu_miguel'],
 };
