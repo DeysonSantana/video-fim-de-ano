@@ -36,9 +36,6 @@ export const V3Cena02Fevereiro: React.FC = () => {
       <Sequence from={645} durationInFrames={160}>
         <SafeAudio category="sfx" name="aplausos" volume={0.8} />
       </Sequence>
-      <Sequence from={655} durationInFrames={160}>
-        <SafeAudio category="falas" name="seu_edson" volume={1} />
-      </Sequence>
 
       {/* 0..280: FullScreenPhotoBeat — first 7 unique Carnival photos */}
       <Sequence from={0} durationInFrames={280}>

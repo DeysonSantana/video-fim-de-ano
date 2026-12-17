@@ -8,6 +8,7 @@ export interface FullScreenPhotoBeatProps {
   eyebrow: string;
   caption: string;
   captions?: string[];
+  eyebrows?: string[];
   durationFrames: number;
   fallbackLabel?: string;
 }
@@ -17,6 +18,7 @@ export const FullScreenPhotoBeat: React.FC<FullScreenPhotoBeatProps> = ({
   eyebrow,
   caption,
   captions,
+  eyebrows,
   durationFrames,
   fallbackLabel = 'Registro 2026',
 }) => {
@@ -30,6 +32,7 @@ export const FullScreenPhotoBeat: React.FC<FullScreenPhotoBeatProps> = ({
 
   const src = uniquePhotos[idx] ?? null;
   const activeCaption = captions && captions[idx] ? captions[idx] : caption;
+  const activeEyebrow = eyebrows && eyebrows[idx] ? eyebrows[idx] : eyebrow;
 
   const zoom = interpolate(local, [0, perPhoto], [1.0, 1.055], {
     extrapolateLeft: 'clamp',
@@ -118,7 +121,7 @@ export const FullScreenPhotoBeat: React.FC<FullScreenPhotoBeatProps> = ({
             textShadow: '0 2px 10px rgba(0,0,0,0.6)',
           }}
         >
-          {eyebrow}
+          {activeEyebrow}
         </div>
         <div
           style={{

@@ -1,7 +1,11 @@
 node_modules/
 build/
-out/
+out/*
+!out/NaEstradaDe2026-V6.mp4
 .remotion/
 *.tmp.wav
 .DS_Store
 npm-debug.log*
+
+__pycache__/
+*.pyc

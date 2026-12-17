@@ -37,9 +37,6 @@ export const V3Cena06SeuMiguel: React.FC = () => {
       <Sequence from={360} durationInFrames={24}>
         <SafeAudio category="sfx" name="record_scratch" volume={0.9} />
       </Sequence>
-      <Sequence from={410} durationInFrames={160}>
-        <SafeAudio category="falas" name="seu_miguel" volume={1} />
-      </Sequence>
       <Sequence from={465} durationInFrames={90}>
         <SafeAudio category="sfx" name="trombone" volume={0.95} />
       </Sequence>

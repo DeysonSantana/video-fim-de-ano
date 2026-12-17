@@ -14,25 +14,46 @@ export type EventKey =
   | '12_dezembro_final';
 
 export type SubEventKey =
+  // Canonical keys (organized by month/event, chronological order)
   | 'carnaval'
-  | 'marco'
+  | 'marco_jornada'
+  | 'marco_visita_jaquison'
+  | 'marco_carreta_taperoa'
   | 'abril_aniversario'
-  | 'mocao_aplauso'
-  | 'maio_maratona'
+  | 'abril_eja_senac'
   | 'maio_maes'
+  | 'maio_mocao_aplauso'
+  | 'maio_maratona'
+  | 'maio_formatura_rh'
+  | 'maio_aniversario_cidade'
+  | 'maio_premio_melhores'
+  | 'maio_semana_s'
+  | 'maio_conexo'
+  | 'maio_corrida_sesc'
+  | 'maio_carreta_castro_alves'
   | 'junho_sao_joao_copa'
-  | 'junho_formatura_rh'
-  | 'julho_carreta_taperoa'
   | 'agosto_lilas'
+  | 'agosto_despedida_geovana'
+  | 'agosto_despedida_irani'
   | 'setembro_exposaj'
   | 'setembro_merendeiras'
   | 'outubro_cuidado'
   | 'outubro_zenaide'
-  | 'outubro_despedidas'
+  | 'outubro_mostra_senac'
+  | 'outubro_equipe80'
   | 'novembro_senac80'
+  | 'novembro_valenca'
+  | 'dezembro_formatura'
+  | 'dezembro_confraternizacao'
+  | 'dezembro_fernanda_cidada'
+  // Legacy aliases kept for the previous versions (Video-01..05)
+  | 'marco'
+  | 'mocao_aplauso'
+  | 'junho_formatura_rh'
+  | 'julho_carreta_taperoa'
+  | 'outubro_despedidas'
   | 'novembro_fernanda'
-  | 'dezembro_formatura_dev'
-  | 'dezembro_confraternizacao';
+  | 'dezembro_formatura_dev';
 
 export type AudioCategory = 'trilha' | 'sfx' | 'falas';
 
@@ -147,6 +168,17 @@ export const CHARACTER_META: Record<string, CharacterMeta> = {
     hairColor: '#3B1E0E',
     hairStyle: 'bob',
   },
+  geovana: {
+    id: 'geovana',
+    displayName: 'Geovana',
+    shortName: 'Geovana',
+    role: 'Despedida • Julho 2026',
+    primaryColor: '#7C3AED',
+    secondaryColor: '#FDE68A',
+    skinTone: '#E3B08C',
+    hairColor: '#3B1E0E',
+    hairStyle: 'wavy',
+  },
   renan: {
     id: 'renan',
     displayName: 'Renan',
@@ -190,6 +222,18 @@ export const CHARACTER_META: Record<string, CharacterMeta> = {
     skinTone: '#C98A63',
     hairColor: '#111827',
     hairStyle: 'short',
+  },
+  junho: {
+    id: 'junho',
+    displayName: 'Junho',
+    shortName: 'Junho',
+    role: 'Lavagem da Carreta • Pit-Stop',
+    primaryColor: '#0369A1',
+    secondaryColor: '#BAE6FD',
+    skinTone: '#D69A6A',
+    hairColor: '#111827',
+    hairStyle: 'bald-side',
+    mustache: true,
   },
   thaise: {
     id: 'thaise',

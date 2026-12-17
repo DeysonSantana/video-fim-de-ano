@@ -1,352 +1,443 @@
 {
-  "generatedAt": "2026-12-16T21:49:20.846Z",
+  "generatedAt": "2026-12-17T20:46:52.127Z",
   "characters": {
-    "bruno": null,
-    "shirley": null,
-    "fernanda": null,
-    "edson": null,
-    "miguel": null,
-    "goretti": null,
-    "irani": null,
-    "renan": null,
-    "moises": null,
-    "carla": null,
-    "jaquinson": null,
-    "thaise": null,
-    "laize": null,
-    "max": null,
-    "alessandra": null,
-    "karina": null,
+    "bruno": "Personagens/bruno-corpo.jpeg",
+    "shirley": "Personagens/shirley-corpo.jpeg",
+    "fernanda": "Personagens/fernanda-corpo.jpeg",
+    "edson": "Personagens/edson-corpo.jpeg",
+    "miguel": "Personagens/Miguel-corpo.jpeg",
+    "goretti": "Personagens/goretti-corpo.jpeg",
+    "geovana": "Personagens/geovana-corpo.jpeg",
+    "irani": "Personagens/irani-corpo.jpeg",
+    "renan": "Personagens/renan-corpo.jpeg",
+    "moises": "Personagens/moises-corpo.jpeg",
+    "carla": "Personagens/carla-corpo.jpeg",
+    "jaquinson": "Personagens/jaquinson-corpo.jpeg",
+    "junho": "Personagens/junho-corpo.jpeg",
+    "thaise": "Personagens/taise-corpo.jpeg",
+    "laize": "Personagens/laize-corpo.jpeg",
+    "max": "Personagens/max-corpo.jpeg",
+    "alessandra": "Personagens/alessandra-corpo.jpeg",
+    "karina": "Personagens/karina-corpo.jpeg",
     "zenaide": null,
-    "jefferson": null
+    "jefferson": "Personagens/jeferson-corpo.jpeg",
+    "seu_edson": "Personagens/edson-corpo.jpeg",
+    "seu_miguel": "Personagens/Miguel-corpo.jpeg",
+    "jeferson": "Personagens/jeferson-corpo.jpeg",
+    "shirlei": "Personagens/shirley-corpo.jpeg"
   },
   "events": {
     "02_fevereiro_carnaval": [
-      "fotos/Fevereiro Carnaval/WhatsApp Image 2026-12-02 at 15.03.26 (4).jpeg",
-      "fotos/Fevereiro Carnaval/WhatsApp Image 2026-12-02 at 15.03.26.jpeg",
-      "fotos/Fevereiro Carnaval/WhatsApp Image 2026-12-02 at 15.03.27.jpeg",
-      "fotos/Fevereiro Carnaval/WhatsApp Image 2026-12-02 at 15.03.28 (3).jpeg",
-      "fotos/Fevereiro Carnaval/WhatsApp Image 2026-12-02 at 15.03.28 (4).jpeg",
-      "fotos/Fevereiro Carnaval/WhatsApp Image 2026-12-02 at 15.03.28.jpeg",
-      "fotos/Fevereiro Carnaval/WhatsApp Image 2026-12-02 at 15.03.30 (1).jpeg",
-      "fotos/Fevereiro Carnaval/WhatsApp Image 2026-12-02 at 15.03.32 (2).jpeg",
-      "fotos/Fevereiro Carnaval/WhatsApp Image 2026-12-02 at 15.03.33 (3).jpeg",
-      "fotos/Fevereiro Carnaval/WhatsApp Image 2026-12-02 at 15.03.33 (4).jpeg",
-      "fotos/Fevereiro Carnaval/WhatsApp Image 2026-12-02 at 15.03.33 (5).jpeg",
-      "fotos/Fevereiro Carnaval/WhatsApp Image 2026-12-02 at 15.03.34 (1).jpeg",
-      "fotos/Fevereiro Carnaval/WhatsApp Image 2026-12-02 at 15.03.34 (3).jpeg",
-      "fotos/Fevereiro Carnaval/WhatsApp Image 2026-12-02 at 15.03.34.jpeg"
+      "fotos/02 - Fevereiro Carnaval/WhatsApp Image 2026-12-02 at 15.03.26 (4).jpeg",
+      "fotos/02 - Fevereiro Carnaval/WhatsApp Image 2026-12-02 at 15.03.28 (3).jpeg",
+      "fotos/02 - Fevereiro Carnaval/WhatsApp Image 2026-12-02 at 15.03.28.jpeg",
+      "fotos/02 - Fevereiro Carnaval/WhatsApp Image 2026-12-02 at 15.03.30 (1).jpeg",
+      "fotos/02 - Fevereiro Carnaval/WhatsApp Image 2026-12-02 at 15.03.32 (2).jpeg",
+      "fotos/02 - Fevereiro Carnaval/WhatsApp Image 2026-12-02 at 15.03.33 (3).jpeg",
+      "fotos/02 - Fevereiro Carnaval/WhatsApp Image 2026-12-02 at 15.03.33 (4).jpeg",
+      "fotos/02 - Fevereiro Carnaval/WhatsApp Image 2026-12-02 at 15.03.33 (5).jpeg",
+      "fotos/02 - Fevereiro Carnaval/WhatsApp Image 2026-12-02 at 15.03.34 (1).jpeg",
+      "fotos/02 - Fevereiro Carnaval/WhatsApp Image 2026-12-02 at 15.03.34 (3).jpeg"
     ],
     "03_marco_jornada": [
-      "fotos/Março_80 anos Senac/WhatsApp Image 2026-12-02 at 15.00.37.jpeg",
-      "fotos/Março_80 anos Senac/WhatsApp Image 2026-12-02 at 15.00.38.jpeg",
-      "fotos/Março/WhatsApp Image 2026-12-02 at 15.52.19.jpeg"
+      "fotos/03 -Março/01 - Jornada Pedagógica  2026.jpeg",
+      "fotos/03 -Março/02 - Jornada Pedagógica.jpeg",
+      "fotos/03 -Março/03 - Visita de Jaquison Beu.jpeg",
+      "fotos/03 -Março/1 - Carreta Taperoá.jpeg",
+      "fotos/03 -Março/7- Carreta Taperoá.jpeg",
+      "fotos/03 -Março/9- Carreta Taperoá.jpeg",
+      "fotos/03 -Março/10- Carreta Taperoá.jpeg"
     ],
     "04_abril_aniversario": [
-      "fotos/Abril - Aniversario da Unidade/WhatsApp Image 2026-12-02 at 15.03.29 (3).jpeg",
-      "fotos/Abril - Aniversario da Unidade/WhatsApp Image 2026-12-02 at 15.03.30 (3).jpeg",
-      "fotos/Abril - Aniversario da Unidade/WhatsApp Image 2026-12-02 at 15.50.08 (1).jpeg",
-      "fotos/Abril - Aniversario da Unidade/WhatsApp Image 2026-12-02 at 15.50.08 (2).jpeg",
-      "fotos/Abril - Aniversario da Unidade/WhatsApp Image 2026-12-02 at 15.50.08.jpeg",
-      "fotos/Moção de Aplauso - Maio/WhatsApp Image 2026-12-02 at 15.03.26 (3).jpeg",
-      "fotos/Moção de Aplauso - Maio/WhatsApp Image 2026-12-02 at 15.03.27 (2).jpeg",
-      "fotos/Moção de Aplauso - Maio/WhatsApp Image 2026-12-02 at 15.03.29 (1).jpeg",
-      "fotos/Moção de Aplauso - Maio/WhatsApp Image 2026-12-02 at 15.03.29 (2).jpeg",
-      "fotos/Moção de Aplauso - Maio/WhatsApp Image 2026-12-02 at 15.03.29.jpeg",
-      "fotos/Moção de Aplauso - Maio/WhatsApp Image 2026-12-02 at 15.03.31 (1).jpeg",
-      "fotos/Moção de Aplauso - Maio/WhatsApp Image 2026-12-02 at 15.03.31.jpeg"
+      "fotos/04 - Abril/01 -Aniversario da CEPSAJ- Alto Santo Antônio.jpeg",
+      "fotos/04 - Abril/02 -Aniversario da Unidade - Alto Santo Antônio.jpeg",
+      "fotos/04 - Abril/03 -Aniversario da Unidade - Alto Santo Antônio - Ação de rua.jpeg",
+      "fotos/04 - Abril/4 - EJA SENAC.jpeg",
+      "fotos/04 - Abril/5 - EJA SENAC.jpeg",
+      "fotos/04 - Abril/6 - EJA SENAC.jpeg"
     ],
     "05_maio_eventos": [
-      "fotos/Maio - Dia das Mães/WhatsApp Image 2026-12-08 at 10.04.46.jpeg",
-      "fotos/Maio - Maratona de Inovação/WhatsApp Image 2026-12-08 at 10.04.47 (1).jpeg",
-      "fotos/Moção de Aplauso - Maio/WhatsApp Image 2026-12-02 at 15.03.26 (3).jpeg",
-      "fotos/Moção de Aplauso - Maio/WhatsApp Image 2026-12-02 at 15.03.27 (2).jpeg",
-      "fotos/Moção de Aplauso - Maio/WhatsApp Image 2026-12-02 at 15.03.29 (1).jpeg",
-      "fotos/Moção de Aplauso - Maio/WhatsApp Image 2026-12-02 at 15.03.29 (2).jpeg",
-      "fotos/Moção de Aplauso - Maio/WhatsApp Image 2026-12-02 at 15.03.29.jpeg",
-      "fotos/Moção de Aplauso - Maio/WhatsApp Image 2026-12-02 at 15.03.31 (1).jpeg",
-      "fotos/Moção de Aplauso - Maio/WhatsApp Image 2026-12-02 at 15.03.31.jpeg"
+      "fotos/05-Maio/0 - Dia das Mães.jpeg",
+      "fotos/05-Maio/1-  Moção de Aplauso.jpeg",
+      "fotos/05-Maio/2 - Moção de Aplauso.jpeg",
+      "fotos/05-Maio/3 - Moção de Aplauso.jpeg",
+      "fotos/05-Maio/4 -Moção de Aplauso.jpeg",
+      "fotos/05-Maio/5 - Moção de Aplauso.jpeg",
+      "fotos/05-Maio/02 - Maratona de Inovação.jpeg",
+      "fotos/05-Maio/6 - Formatura de RH.jpeg",
+      "fotos/05-Maio/50 - Anivesario da cidade.jpeg",
+      "fotos/05-Maio/68 - Prémio Melhores do Ano.jpeg",
+      "fotos/05-Maio/69 - Semana S.jpeg",
+      "fotos/05-Maio/70 - Semana S.jpeg",
+      "fotos/05-Maio/71 - SEMANA S.jpeg",
+      "fotos/05-Maio/72- SEMANA S.jpeg",
+      "fotos/05-Maio/73 - Ação CONEXO sala do Empreendedor.jpeg",
+      "fotos/05-Maio/74 - Ação CONEXO Sala do empreendedor.jpeg",
+      "fotos/05-Maio/75 - Corrida SESC.jpeg",
+      "fotos/05-Maio/79 - Carreta Castro Alves.jpeg",
+      "fotos/05-Maio/80 - Carreta Castro Alves - SENAC.jpeg",
+      "fotos/05-Maio/81 - Carreta Castro Alves - SENAC.jpeg",
+      "fotos/05-Maio/82 - Carreta Castro Alves - SENAC.jpeg",
+      "fotos/05-Maio/83 - Carreta Castro Alves - SENAC.jpeg",
+      "fotos/05-Maio/84 - Carreta Castro Alves - SENAC.jpeg"
     ],
     "06_junho_festas": [
-      "fotos/Formatura de RH - Maio/WhatsApp Image 2026-12-02 at 15.03.33 (1).jpeg",
-      "fotos/Junho/WhatsApp Image 2026-12-02 at 15.03.27 (3).jpeg",
-      "fotos/São João e Copa/WhatsApp Image 2026-12-02 at 15.03.26 (1).jpeg",
-      "fotos/São João e Copa/WhatsApp Image 2026-12-02 at 15.03.26 (2).jpeg",
-      "fotos/São João e Copa/WhatsApp Image 2026-12-02 at 15.46.03 (1).jpeg",
-      "fotos/São João e Copa/WhatsApp Image 2026-12-02 at 15.46.03.jpeg"
+      "fotos/06 -Junho/WhatsApp Image 2026-12-02 at 15.03.26 (1).jpeg",
+      "fotos/06 -Junho/WhatsApp Image 2026-12-02 at 15.03.26 (2).jpeg",
+      "fotos/06 -Junho/WhatsApp Image 2026-12-02 at 15.46.03 (1).jpeg"
     ],
-    "07_julho_estrada": [
-      "fotos/Maio - Carreta Taperoá/WhatsApp Image 2026-12-10 at 16.24.40.jpeg",
-      "fotos/Maio - Carreta Taperoá/WhatsApp Image 2026-12-10 at 16.44.05 (1).jpeg",
-      "fotos/Maio - Carreta Taperoá/WhatsApp Image 2026-12-10 at 16.44.05.jpeg",
-      "fotos/Maio - Carreta Taperoá/WhatsApp Image 2026-12-10 at 16.44.06 (1).jpeg",
-      "fotos/Maio - Carreta Taperoá/WhatsApp Image 2026-12-10 at 16.44.06.jpeg"
-    ],
+    "07_julho_estrada": [],
     "08_agosto_eventos": [
-      "fotos/Agosto Lilás/WhatsApp Image 2026-12-02 at 15.50.57.jpeg"
+      "fotos/08 - Agosto/Agosto Lilas.jpeg",
+      "fotos/08 - Agosto/Despedida de Geovana.jpeg",
+      "fotos/08 - Agosto/Despedida de Irani.jpeg"
     ],
     "09_setembro_exposaj": [
-      "fotos/Setembro - Entrega de Certificado das Merendeiras/WhatsApp Image 2026-12-04 at 19.08.06 (1).jpeg",
-      "fotos/Setembro - Entrega de Certificado das Merendeiras/WhatsApp Image 2026-12-04 at 19.08.06.jpeg",
-      "fotos/Setembro - Entrega de Certificado das Merendeiras/WhatsApp Image 2026-12-04 at 19.08.07 (1).jpeg",
-      "fotos/Setembro - Entrega de Certificado das Merendeiras/WhatsApp Image 2026-12-04 at 19.08.07.jpeg",
-      "fotos/Setembro - Exposaj Cozinha Show/WhatsApp Image 2026-12-02 at 15.03.28 (1).jpeg",
-      "fotos/Setembro - Exposaj Cozinha Show/WhatsApp Image 2026-12-02 at 15.03.28 (2).jpeg",
-      "fotos/Setembro - Exposaj Cozinha Show/WhatsApp Image 2026-12-02 at 15.03.30 (2).jpeg",
-      "fotos/Setembro - Exposaj Cozinha Show/WhatsApp Image 2026-12-02 at 15.03.30 (4).jpeg",
-      "fotos/Setembro - Exposaj Cozinha Show/WhatsApp Image 2026-12-02 at 15.03.31.jpeg",
-      "fotos/Setembro - Exposaj Cozinha Show/WhatsApp Image 2026-12-02 at 15.03.32 (4).jpeg"
+      "fotos/09 - Setembro/1 - Exposaj.jpeg",
+      "fotos/09 - Setembro/2 -Exposaj 2026.jpeg",
+      "fotos/09 - Setembro/3 - Exposaj.jpeg",
+      "fotos/09 - Setembro/4 - Visita a Exposaj.jpeg",
+      "fotos/09 - Setembro/5 - Entrega de Certificado das Merendeiras.jpeg",
+      "fotos/09 - Setembro/6 - Entrega de Certificado das Merendeiras.jpeg",
+      "fotos/09 - Setembro/7 - Entrega de Certificado das Merendeiras.jpeg",
+      "fotos/09 - Setembro/8 -Entrega de Certificado das Merendeiras.jpeg"
     ],
     "10_outubro_eventos": [
-      "fotos/Cha de Fralda de Zenaide - Outubro/WhatsApp Image 2026-12-02 at 15.03.30.jpeg",
-      "fotos/Cha de Fralda de Zenaide - Outubro/WhatsApp Image 2026-12-02 at 15.03.31 (2).jpeg",
-      "fotos/Despedida de Geovana/WhatsApp Image 2026-12-02 at 15.03.29 (4).jpeg",
-      "fotos/Despedida de Irani/WhatsApp Image 2026-12-02 at 15.03.27 (1).jpeg",
-      "fotos/Semana do Cuidado - outubro/WhatsApp Image 2026-12-02 at 15.04.01 (1).jpeg",
-      "fotos/Semana do Cuidado - outubro/WhatsApp Image 2026-12-02 at 15.04.01.jpeg",
-      "fotos/Semana do Cuidado - outubro/WhatsApp Image 2026-12-02 at 15.04.02.jpeg"
+      "fotos/10 - Outubro/1 -semana do Cuidado.jpeg",
+      "fotos/10 - Outubro/2 - Semana do cuidado.jpeg",
+      "fotos/10 - Outubro/3 - Semana do Cuidado.jpeg",
+      "fotos/10 - Outubro/4- Cha de Fralda de Zenaide.jpeg",
+      "fotos/10 - Outubro/5 - Cha de Fralda de Zenaide.jpeg",
+      "fotos/10 - Outubro/6 - Mostra SENAC.jpeg",
+      "fotos/10 - Outubro/7 - Mostra SENAC .jpeg",
+      "fotos/10 - Outubro/8 - Mostra SENAC.jpeg",
+      "fotos/10 - Outubro/04- Equipe 80 anos SENAC.jpeg"
     ],
     "11_novembro_senac80": [
-      "fotos/Fernanda - Titutlo de Cidadã amargosense - Novembro/WhatsApp Image 2026-12-15 at 16.16.18 (1).jpeg",
-      "fotos/Fernanda - Titutlo de Cidadã amargosense - Novembro/WhatsApp Image 2026-12-15 at 16.16.18.jpeg",
-      "fotos/Senac 80 anos - Novembro/WhatsApp Image 2026-12-02 at 15.03.32.jpeg"
+      "fotos/11 - Novembro/1- 80 anos SENAC.jpeg",
+      "fotos/11 - Novembro/2 - Entrega de certificados convênio Valença.jpeg",
+      "fotos/11 - Novembro/3 - Entrega de certificados convênio Valença.jpeg"
     ],
     "12_dezembro_final": [
-      "fotos/confraternização 2026 - Dezembro/WhatsApp Image 2026-12-15 at 16.21.59.jpeg",
-      "fotos/confraternização 2026 - Dezembro/WhatsApp Image 2026-12-15 at 16.22.04.jpeg",
-      "fotos/confraternização 2026 - Dezembro/WhatsApp Image 2026-12-15 at 16.22.05 (1).jpeg",
-      "fotos/confraternização 2026 - Dezembro/WhatsApp Image 2026-12-15 at 16.22.05.jpeg",
-      "fotos/confraternização 2026 - Dezembro/WhatsApp Image 2026-12-15 at 16.22.06 (1).jpeg",
-      "fotos/confraternização 2026 - Dezembro/WhatsApp Image 2026-12-15 at 16.22.06 (2).jpeg",
-      "fotos/confraternização 2026 - Dezembro/WhatsApp Image 2026-12-15 at 16.22.06.jpeg",
-      "fotos/confraternização 2026 - Dezembro/WhatsApp Image 2026-12-15 at 16.22.07 (1).jpeg",
-      "fotos/confraternização 2026 - Dezembro/WhatsApp Image 2026-12-15 at 16.22.07.jpeg",
-      "fotos/confraternização 2026 - Dezembro/WhatsApp Image 2026-12-15 at 16.22.08 (1).jpeg",
-      "fotos/confraternização 2026 - Dezembro/WhatsApp Image 2026-12-15 at 16.22.08.jpeg",
-      "fotos/confraternização 2026 - Dezembro/WhatsApp Image 2026-12-15 at 16.23.26.jpeg",
-      "fotos/confraternização 2026 - Dezembro/WhatsApp Image 2026-12-15 at 16.42.04.jpeg",
-      "fotos/Formatura da Turma de Desenvolvimento de Sistemas e Administração - Dezembro/WhatsApp Image 2026-12-15 at 16.16.22 (1).jpeg",
-      "fotos/Formatura da Turma de Desenvolvimento de Sistemas e Administração - Dezembro/WhatsApp Image 2026-12-15 at 16.16.22 (2).jpeg",
-      "fotos/Formatura da Turma de Desenvolvimento de Sistemas e Administração - Dezembro/WhatsApp Image 2026-12-15 at 16.16.22.jpeg",
-      "fotos/Formatura da Turma de Desenvolvimento de Sistemas e Administração - Dezembro/WhatsApp Image 2026-12-15 at 16.16.23 (1).jpeg",
-      "fotos/Formatura da Turma de Desenvolvimento de Sistemas e Administração - Dezembro/WhatsApp Image 2026-12-15 at 16.16.23 (2).jpeg",
-      "fotos/Formatura da Turma de Desenvolvimento de Sistemas e Administração - Dezembro/WhatsApp Image 2026-12-15 at 16.16.23 (3).jpeg",
-      "fotos/Formatura da Turma de Desenvolvimento de Sistemas e Administração - Dezembro/WhatsApp Image 2026-12-15 at 16.16.23.jpeg",
-      "fotos/Formatura da Turma de Desenvolvimento de Sistemas e Administração - Dezembro/WhatsApp Image 2026-12-15 at 16.16.24 (1).jpeg",
-      "fotos/Formatura da Turma de Desenvolvimento de Sistemas e Administração - Dezembro/WhatsApp Image 2026-12-15 at 16.16.24.jpeg"
+      "fotos/12 - Dezembro/01 - Formatura 2026.jpeg",
+      "fotos/12 - Dezembro/01 - Formatura Curso Tecnico em ADM.jpeg",
+      "fotos/12 - Dezembro/01 - Formatura Tec Desenvovimento de Sistemas tarde.jpeg",
+      "fotos/12 - Dezembro/02 - Formatura 2026.jpeg",
+      "fotos/12 - Dezembro/02 - Formatura Tec Desenvovimento de Sistemas manhã.jpeg",
+      "fotos/12 - Dezembro/03 - Formatura 2026.jpeg",
+      "fotos/12 - Dezembro/04 - Formatura 2026.jpeg",
+      "fotos/12 - Dezembro/05- Formatura 2026.jpeg",
+      "fotos/12 - Dezembro/1 - Confraternização SENAC SAJ.jpeg",
+      "fotos/12 - Dezembro/2 - Confraternização SENAC SAJ.jpeg",
+      "fotos/12 - Dezembro/3 - confraternização SENAC SAJ.jpeg",
+      "fotos/12 - Dezembro/4 -Confraternização SENAC SAJ.jpeg",
+      "fotos/12 - Dezembro/5- Confraternização SENAC SAJ.jpeg",
+      "fotos/12 - Dezembro/6 -Confraternização SENAC SAJ.jpeg",
+      "fotos/12 - Dezembro/8 - Confraternização SENAC SAJ.jpeg",
+      "fotos/12 - Dezembro/WhatsApp Image 2026-12-15 at 16.22.06 (2).jpeg",
+      "fotos/12 - Dezembro/WhatsApp Image 2026-12-15 at 16.22.06.jpeg",
+      "fotos/12 - Dezembro/WhatsApp Image 2026-12-15 at 16.22.07 (1).jpeg",
+      "fotos/12 - Dezembro/WhatsApp Image 2026-12-15 at 16.22.07.jpeg",
+      "fotos/12 - Dezembro/WhatsApp Image 2026-12-15 at 16.22.08 (1).jpeg",
+      "fotos/12 - Dezembro/WhatsApp Image 2026-12-15 at 16.22.08.jpeg",
+      "fotos/12 - Dezembro/8 - Fernanda - Titutlo de Cidadã amargosense.jpeg",
+      "fotos/12 - Dezembro/9 - Fernanda - Titutlo de Cidadã amargosense.jpeg"
     ]
   },
   "subEvents": {
     "carnaval": [
-      "fotos/Fevereiro Carnaval/WhatsApp Image 2026-12-02 at 15.03.26 (4).jpeg",
-      "fotos/Fevereiro Carnaval/WhatsApp Image 2026-12-02 at 15.03.26.jpeg",
-      "fotos/Fevereiro Carnaval/WhatsApp Image 2026-12-02 at 15.03.27.jpeg",
-      "fotos/Fevereiro Carnaval/WhatsApp Image 2026-12-02 at 15.03.28 (3).jpeg",
-      "fotos/Fevereiro Carnaval/WhatsApp Image 2026-12-02 at 15.03.28 (4).jpeg",
-      "fotos/Fevereiro Carnaval/WhatsApp Image 2026-12-02 at 15.03.28.jpeg",
-      "fotos/Fevereiro Carnaval/WhatsApp Image 2026-12-02 at 15.03.30 (1).jpeg",
-      "fotos/Fevereiro Carnaval/WhatsApp Image 2026-12-02 at 15.03.32 (2).jpeg",
-      "fotos/Fevereiro Carnaval/WhatsApp Image 2026-12-02 at 15.03.33 (3).jpeg",
-      "fotos/Fevereiro Carnaval/WhatsApp Image 2026-12-02 at 15.03.33 (4).jpeg",
-      "fotos/Fevereiro Carnaval/WhatsApp Image 2026-12-02 at 15.03.33 (5).jpeg",
-      "fotos/Fevereiro Carnaval/WhatsApp Image 2026-12-02 at 15.03.34 (1).jpeg",
-      "fotos/Fevereiro Carnaval/WhatsApp Image 2026-12-02 at 15.03.34 (3).jpeg",
-      "fotos/Fevereiro Carnaval/WhatsApp Image 2026-12-02 at 15.03.34.jpeg"
+      "fotos/02 - Fevereiro Carnaval/WhatsApp Image 2026-12-02 at 15.03.26 (4).jpeg",
+      "fotos/02 - Fevereiro Carnaval/WhatsApp Image 2026-12-02 at 15.03.28 (3).jpeg",
+      "fotos/02 - Fevereiro Carnaval/WhatsApp Image 2026-12-02 at 15.03.28.jpeg",
+      "fotos/02 - Fevereiro Carnaval/WhatsApp Image 2026-12-02 at 15.03.30 (1).jpeg",
+      "fotos/02 - Fevereiro Carnaval/WhatsApp Image 2026-12-02 at 15.03.32 (2).jpeg",
+      "fotos/02 - Fevereiro Carnaval/WhatsApp Image 2026-12-02 at 15.03.33 (3).jpeg",
+      "fotos/02 - Fevereiro Carnaval/WhatsApp Image 2026-12-02 at 15.03.33 (4).jpeg",
+      "fotos/02 - Fevereiro Carnaval/WhatsApp Image 2026-12-02 at 15.03.33 (5).jpeg",
+      "fotos/02 - Fevereiro Carnaval/WhatsApp Image 2026-12-02 at 15.03.34 (1).jpeg",
+      "fotos/02 - Fevereiro Carnaval/WhatsApp Image 2026-12-02 at 15.03.34 (3).jpeg"
     ],
-    "marco": [
-      "fotos/Março_80 anos Senac/WhatsApp Image 2026-12-02 at 15.00.37.jpeg",
-      "fotos/Março_80 anos Senac/WhatsApp Image 2026-12-02 at 15.00.38.jpeg",
-      "fotos/Março/WhatsApp Image 2026-12-02 at 15.52.19.jpeg"
+    "marco_jornada": [
+      "fotos/03 -Março/01 - Jornada Pedagógica  2026.jpeg",
+      "fotos/03 -Março/02 - Jornada Pedagógica.jpeg"
+    ],
+    "marco_visita_jaquison": [
+      "fotos/03 -Março/03 - Visita de Jaquison Beu.jpeg"
+    ],
+    "marco_carreta_taperoa": [
+      "fotos/03 -Março/1 - Carreta Taperoá.jpeg",
+      "fotos/03 -Março/7- Carreta Taperoá.jpeg",
+      "fotos/03 -Março/9- Carreta Taperoá.jpeg",
+      "fotos/03 -Março/10- Carreta Taperoá.jpeg"
     ],
     "abril_aniversario": [
-      "fotos/Abril - Aniversario da Unidade/WhatsApp Image 2026-12-02 at 15.03.29 (3).jpeg",
-      "fotos/Abril - Aniversario da Unidade/WhatsApp Image 2026-12-02 at 15.03.30 (3).jpeg",
-      "fotos/Abril - Aniversario da Unidade/WhatsApp Image 2026-12-02 at 15.50.08 (1).jpeg",
-      "fotos/Abril - Aniversario da Unidade/WhatsApp Image 2026-12-02 at 15.50.08 (2).jpeg",
-      "fotos/Abril - Aniversario da Unidade/WhatsApp Image 2026-12-02 at 15.50.08.jpeg"
+      "fotos/04 - Abril/01 -Aniversario da CEPSAJ- Alto Santo Antônio.jpeg",
+      "fotos/04 - Abril/02 -Aniversario da Unidade - Alto Santo Antônio.jpeg",
+      "fotos/04 - Abril/03 -Aniversario da Unidade - Alto Santo Antônio - Ação de rua.jpeg"
     ],
-    "mocao_aplauso": [
-      "fotos/Moção de Aplauso - Maio/WhatsApp Image 2026-12-02 at 15.03.26 (3).jpeg",
-      "fotos/Moção de Aplauso - Maio/WhatsApp Image 2026-12-02 at 15.03.27 (2).jpeg",
-      "fotos/Moção de Aplauso - Maio/WhatsApp Image 2026-12-02 at 15.03.29 (1).jpeg",
-      "fotos/Moção de Aplauso - Maio/WhatsApp Image 2026-12-02 at 15.03.29 (2).jpeg",
-      "fotos/Moção de Aplauso - Maio/WhatsApp Image 2026-12-02 at 15.03.29.jpeg",
-      "fotos/Moção de Aplauso - Maio/WhatsApp Image 2026-12-02 at 15.03.31 (1).jpeg",
-      "fotos/Moção de Aplauso - Maio/WhatsApp Image 2026-12-02 at 15.03.31.jpeg"
-    ],
-    "maio_maratona": [
-      "fotos/Maio - Maratona de Inovação/WhatsApp Image 2026-12-08 at 10.04.47 (1).jpeg"
+    "abril_eja_senac": [
+      "fotos/04 - Abril/4 - EJA SENAC.jpeg",
+      "fotos/04 - Abril/5 - EJA SENAC.jpeg",
+      "fotos/04 - Abril/6 - EJA SENAC.jpeg"
     ],
     "maio_maes": [
-      "fotos/Maio - Dia das Mães/WhatsApp Image 2026-12-08 at 10.04.46.jpeg"
+      "fotos/05-Maio/0 - Dia das Mães.jpeg"
+    ],
+    "maio_mocao_aplauso": [
+      "fotos/05-Maio/1-  Moção de Aplauso.jpeg",
+      "fotos/05-Maio/2 - Moção de Aplauso.jpeg",
+      "fotos/05-Maio/3 - Moção de Aplauso.jpeg",
+      "fotos/05-Maio/4 -Moção de Aplauso.jpeg",
+      "fotos/05-Maio/5 - Moção de Aplauso.jpeg"
+    ],
+    "maio_maratona": [
+      "fotos/05-Maio/02 - Maratona de Inovação.jpeg"
+    ],
+    "maio_formatura_rh": [
+      "fotos/05-Maio/6 - Formatura de RH.jpeg"
+    ],
+    "maio_aniversario_cidade": [
+      "fotos/05-Maio/50 - Anivesario da cidade.jpeg"
+    ],
+    "maio_premio_melhores": [
+      "fotos/05-Maio/68 - Prémio Melhores do Ano.jpeg"
+    ],
+    "maio_semana_s": [
+      "fotos/05-Maio/69 - Semana S.jpeg",
+      "fotos/05-Maio/70 - Semana S.jpeg",
+      "fotos/05-Maio/71 - SEMANA S.jpeg",
+      "fotos/05-Maio/72- SEMANA S.jpeg"
+    ],
+    "maio_conexo": [
+      "fotos/05-Maio/73 - Ação CONEXO sala do Empreendedor.jpeg",
+      "fotos/05-Maio/74 - Ação CONEXO Sala do empreendedor.jpeg"
+    ],
+    "maio_corrida_sesc": [
+      "fotos/05-Maio/75 - Corrida SESC.jpeg"
+    ],
+    "maio_carreta_castro_alves": [
+      "fotos/05-Maio/79 - Carreta Castro Alves.jpeg",
+      "fotos/05-Maio/80 - Carreta Castro Alves - SENAC.jpeg",
+      "fotos/05-Maio/81 - Carreta Castro Alves - SENAC.jpeg",
+      "fotos/05-Maio/82 - Carreta Castro Alves - SENAC.jpeg",
+      "fotos/05-Maio/83 - Carreta Castro Alves - SENAC.jpeg",
+      "fotos/05-Maio/84 - Carreta Castro Alves - SENAC.jpeg"
     ],
     "junho_sao_joao_copa": [
-      "fotos/Junho/WhatsApp Image 2026-12-02 at 15.03.27 (3).jpeg",
-      "fotos/São João e Copa/WhatsApp Image 2026-12-02 at 15.03.26 (1).jpeg",
-      "fotos/São João e Copa/WhatsApp Image 2026-12-02 at 15.03.26 (2).jpeg",
-      "fotos/São João e Copa/WhatsApp Image 2026-12-02 at 15.46.03 (1).jpeg",
-      "fotos/São João e Copa/WhatsApp Image 2026-12-02 at 15.46.03.jpeg"
-    ],
-    "junho_formatura_rh": [
-      "fotos/Formatura de RH - Maio/WhatsApp Image 2026-12-02 at 15.03.33 (1).jpeg"
-    ],
-    "julho_carreta_taperoa": [
-      "fotos/Maio - Carreta Taperoá/WhatsApp Image 2026-12-10 at 16.24.40.jpeg",
-      "fotos/Maio - Carreta Taperoá/WhatsApp Image 2026-12-10 at 16.44.05 (1).jpeg",
-      "fotos/Maio - Carreta Taperoá/WhatsApp Image 2026-12-10 at 16.44.05.jpeg",
-      "fotos/Maio - Carreta Taperoá/WhatsApp Image 2026-12-10 at 16.44.06 (1).jpeg",
-      "fotos/Maio - Carreta Taperoá/WhatsApp Image 2026-12-10 at 16.44.06.jpeg"
+      "fotos/06 -Junho/WhatsApp Image 2026-12-02 at 15.03.26 (1).jpeg",
+      "fotos/06 -Junho/WhatsApp Image 2026-12-02 at 15.03.26 (2).jpeg",
+      "fotos/06 -Junho/WhatsApp Image 2026-12-02 at 15.46.03 (1).jpeg"
     ],
     "agosto_lilas": [
-      "fotos/Agosto Lilás/WhatsApp Image 2026-12-02 at 15.50.57.jpeg"
+      "fotos/08 - Agosto/Agosto Lilas.jpeg"
+    ],
+    "agosto_despedida_geovana": [
+      "fotos/08 - Agosto/Despedida de Geovana.jpeg"
+    ],
+    "agosto_despedida_irani": [
+      "fotos/08 - Agosto/Despedida de Irani.jpeg"
     ],
     "setembro_exposaj": [
-      "fotos/Setembro - Exposaj Cozinha Show/WhatsApp Image 2026-12-02 at 15.03.28 (1).jpeg",
-      "fotos/Setembro - Exposaj Cozinha Show/WhatsApp Image 2026-12-02 at 15.03.28 (2).jpeg",
-      "fotos/Setembro - Exposaj Cozinha Show/WhatsApp Image 2026-12-02 at 15.03.30 (2).jpeg",
-      "fotos/Setembro - Exposaj Cozinha Show/WhatsApp Image 2026-12-02 at 15.03.30 (4).jpeg",
-      "fotos/Setembro - Exposaj Cozinha Show/WhatsApp Image 2026-12-02 at 15.03.31.jpeg",
-      "fotos/Setembro - Exposaj Cozinha Show/WhatsApp Image 2026-12-02 at 15.03.32 (4).jpeg"
+      "fotos/09 - Setembro/1 - Exposaj.jpeg",
+      "fotos/09 - Setembro/2 -Exposaj 2026.jpeg",
+      "fotos/09 - Setembro/3 - Exposaj.jpeg",
+      "fotos/09 - Setembro/4 - Visita a Exposaj.jpeg"
     ],
     "setembro_merendeiras": [
-      "fotos/Setembro - Entrega de Certificado das Merendeiras/WhatsApp Image 2026-12-04 at 19.08.06 (1).jpeg",
-      "fotos/Setembro - Entrega de Certificado das Merendeiras/WhatsApp Image 2026-12-04 at 19.08.06.jpeg",
-      "fotos/Setembro - Entrega de Certificado das Merendeiras/WhatsApp Image 2026-12-04 at 19.08.07 (1).jpeg",
-      "fotos/Setembro - Entrega de Certificado das Merendeiras/WhatsApp Image 2026-12-04 at 19.08.07.jpeg"
+      "fotos/09 - Setembro/5 - Entrega de Certificado das Merendeiras.jpeg",
+      "fotos/09 - Setembro/6 - Entrega de Certificado das Merendeiras.jpeg",
+      "fotos/09 - Setembro/7 - Entrega de Certificado das Merendeiras.jpeg",
+      "fotos/09 - Setembro/8 -Entrega de Certificado das Merendeiras.jpeg"
     ],
     "outubro_cuidado": [
-      "fotos/Semana do Cuidado - outubro/WhatsApp Image 2026-12-02 at 15.04.01 (1).jpeg",
-      "fotos/Semana do Cuidado - outubro/WhatsApp Image 2026-12-02 at 15.04.01.jpeg",
-      "fotos/Semana do Cuidado - outubro/WhatsApp Image 2026-12-02 at 15.04.02.jpeg"
+      "fotos/10 - Outubro/1 -semana do Cuidado.jpeg",
+      "fotos/10 - Outubro/2 - Semana do cuidado.jpeg",
+      "fotos/10 - Outubro/3 - Semana do Cuidado.jpeg"
     ],
     "outubro_zenaide": [
-      "fotos/Cha de Fralda de Zenaide - Outubro/WhatsApp Image 2026-12-02 at 15.03.30.jpeg",
-      "fotos/Cha de Fralda de Zenaide - Outubro/WhatsApp Image 2026-12-02 at 15.03.31 (2).jpeg"
+      "fotos/10 - Outubro/4- Cha de Fralda de Zenaide.jpeg",
+      "fotos/10 - Outubro/5 - Cha de Fralda de Zenaide.jpeg"
     ],
-    "outubro_despedidas": [
-      "fotos/Despedida de Geovana/WhatsApp Image 2026-12-02 at 15.03.29 (4).jpeg",
-      "fotos/Despedida de Irani/WhatsApp Image 2026-12-02 at 15.03.27 (1).jpeg"
+    "outubro_mostra_senac": [
+      "fotos/10 - Outubro/6 - Mostra SENAC.jpeg",
+      "fotos/10 - Outubro/7 - Mostra SENAC .jpeg",
+      "fotos/10 - Outubro/8 - Mostra SENAC.jpeg"
+    ],
+    "outubro_equipe80": [
+      "fotos/10 - Outubro/04- Equipe 80 anos SENAC.jpeg"
     ],
     "novembro_senac80": [
-      "fotos/Senac 80 anos - Novembro/WhatsApp Image 2026-12-02 at 15.03.32.jpeg"
+      "fotos/11 - Novembro/1- 80 anos SENAC.jpeg"
     ],
-    "novembro_fernanda": [
-      "fotos/Fernanda - Titutlo de Cidadã amargosense - Novembro/WhatsApp Image 2026-12-15 at 16.16.18 (1).jpeg",
-      "fotos/Fernanda - Titutlo de Cidadã amargosense - Novembro/WhatsApp Image 2026-12-15 at 16.16.18.jpeg"
+    "novembro_valenca": [
+      "fotos/11 - Novembro/2 - Entrega de certificados convênio Valença.jpeg",
+      "fotos/11 - Novembro/3 - Entrega de certificados convênio Valença.jpeg"
     ],
-    "dezembro_formatura_dev": [
-      "fotos/Formatura da Turma de Desenvolvimento de Sistemas e Administração - Dezembro/WhatsApp Image 2026-12-15 at 16.16.22 (1).jpeg",
-      "fotos/Formatura da Turma de Desenvolvimento de Sistemas e Administração - Dezembro/WhatsApp Image 2026-12-15 at 16.16.22 (2).jpeg",
-      "fotos/Formatura da Turma de Desenvolvimento de Sistemas e Administração - Dezembro/WhatsApp Image 2026-12-15 at 16.16.22.jpeg",
-      "fotos/Formatura da Turma de Desenvolvimento de Sistemas e Administração - Dezembro/WhatsApp Image 2026-12-15 at 16.16.23 (1).jpeg",
-      "fotos/Formatura da Turma de Desenvolvimento de Sistemas e Administração - Dezembro/WhatsApp Image 2026-12-15 at 16.16.23 (2).jpeg",
-      "fotos/Formatura da Turma de Desenvolvimento de Sistemas e Administração - Dezembro/WhatsApp Image 2026-12-15 at 16.16.23 (3).jpeg",
-      "fotos/Formatura da Turma de Desenvolvimento de Sistemas e Administração - Dezembro/WhatsApp Image 2026-12-15 at 16.16.23.jpeg",
-      "fotos/Formatura da Turma de Desenvolvimento de Sistemas e Administração - Dezembro/WhatsApp Image 2026-12-15 at 16.16.24 (1).jpeg",
-      "fotos/Formatura da Turma de Desenvolvimento de Sistemas e Administração - Dezembro/WhatsApp Image 2026-12-15 at 16.16.24.jpeg"
+    "dezembro_formatura": [
+      "fotos/12 - Dezembro/01 - Formatura 2026.jpeg",
+      "fotos/12 - Dezembro/01 - Formatura Curso Tecnico em ADM.jpeg",
+      "fotos/12 - Dezembro/01 - Formatura Tec Desenvovimento de Sistemas tarde.jpeg",
+      "fotos/12 - Dezembro/02 - Formatura 2026.jpeg",
+      "fotos/12 - Dezembro/02 - Formatura Tec Desenvovimento de Sistemas manhã.jpeg",
+      "fotos/12 - Dezembro/03 - Formatura 2026.jpeg",
+      "fotos/12 - Dezembro/04 - Formatura 2026.jpeg",
+      "fotos/12 - Dezembro/05- Formatura 2026.jpeg"
     ],
     "dezembro_confraternizacao": [
-      "fotos/confraternização 2026 - Dezembro/WhatsApp Image 2026-12-15 at 16.21.59.jpeg",
-      "fotos/confraternização 2026 - Dezembro/WhatsApp Image 2026-12-15 at 16.22.04.jpeg",
-      "fotos/confraternização 2026 - Dezembro/WhatsApp Image 2026-12-15 at 16.22.05 (1).jpeg",
-      "fotos/confraternização 2026 - Dezembro/WhatsApp Image 2026-12-15 at 16.22.05.jpeg",
-      "fotos/confraternização 2026 - Dezembro/WhatsApp Image 2026-12-15 at 16.22.06 (1).jpeg",
-      "fotos/confraternização 2026 - Dezembro/WhatsApp Image 2026-12-15 at 16.22.06 (2).jpeg",
-      "fotos/confraternização 2026 - Dezembro/WhatsApp Image 2026-12-15 at 16.22.06.jpeg",
-      "fotos/confraternização 2026 - Dezembro/WhatsApp Image 2026-12-15 at 16.22.07 (1).jpeg",
-      "fotos/confraternização 2026 - Dezembro/WhatsApp Image 2026-12-15 at 16.22.07.jpeg",
-      "fotos/confraternização 2026 - Dezembro/WhatsApp Image 2026-12-15 at 16.22.08 (1).jpeg",
-      "fotos/confraternização 2026 - Dezembro/WhatsApp Image 2026-12-15 at 16.22.08.jpeg",
-      "fotos/confraternização 2026 - Dezembro/WhatsApp Image 2026-12-15 at 16.23.26.jpeg",
-      "fotos/confraternização 2026 - Dezembro/WhatsApp Image 2026-12-15 at 16.42.04.jpeg"
+      "fotos/12 - Dezembro/1 - Confraternização SENAC SAJ.jpeg",
+      "fotos/12 - Dezembro/2 - Confraternização SENAC SAJ.jpeg",
+      "fotos/12 - Dezembro/3 - confraternização SENAC SAJ.jpeg",
+      "fotos/12 - Dezembro/4 -Confraternização SENAC SAJ.jpeg",
+      "fotos/12 - Dezembro/5- Confraternização SENAC SAJ.jpeg",
+      "fotos/12 - Dezembro/6 -Confraternização SENAC SAJ.jpeg",
+      "fotos/12 - Dezembro/8 - Confraternização SENAC SAJ.jpeg",
+      "fotos/12 - Dezembro/WhatsApp Image 2026-12-15 at 16.22.06 (2).jpeg",
+      "fotos/12 - Dezembro/WhatsApp Image 2026-12-15 at 16.22.06.jpeg",
+      "fotos/12 - Dezembro/WhatsApp Image 2026-12-15 at 16.22.07 (1).jpeg",
+      "fotos/12 - Dezembro/WhatsApp Image 2026-12-15 at 16.22.07.jpeg",
+      "fotos/12 - Dezembro/WhatsApp Image 2026-12-15 at 16.22.08 (1).jpeg",
+      "fotos/12 - Dezembro/WhatsApp Image 2026-12-15 at 16.22.08.jpeg"
+    ],
+    "dezembro_fernanda_cidada": [
+      "fotos/12 - Dezembro/8 - Fernanda - Titutlo de Cidadã amargosense.jpeg",
+      "fotos/12 - Dezembro/9 - Fernanda - Titutlo de Cidadã amargosense.jpeg"
+    ],
+    "marco": [
+      "fotos/03 -Março/01 - Jornada Pedagógica  2026.jpeg",
+      "fotos/03 -Março/02 - Jornada Pedagógica.jpeg",
+      "fotos/03 -Março/03 - Visita de Jaquison Beu.jpeg"
+    ],
+    "mocao_aplauso": [
+      "fotos/05-Maio/1-  Moção de Aplauso.jpeg",
+      "fotos/05-Maio/2 - Moção de Aplauso.jpeg",
+      "fotos/05-Maio/3 - Moção de Aplauso.jpeg",
+      "fotos/05-Maio/4 -Moção de Aplauso.jpeg",
+      "fotos/05-Maio/5 - Moção de Aplauso.jpeg"
+    ],
+    "junho_formatura_rh": [
+      "fotos/05-Maio/6 - Formatura de RH.jpeg"
+    ],
+    "julho_carreta_taperoa": [
+      "fotos/03 -Março/1 - Carreta Taperoá.jpeg",
+      "fotos/03 -Março/7- Carreta Taperoá.jpeg",
+      "fotos/03 -Março/9- Carreta Taperoá.jpeg",
+      "fotos/03 -Março/10- Carreta Taperoá.jpeg"
+    ],
+    "outubro_despedidas": [
+      "fotos/08 - Agosto/Despedida de Geovana.jpeg",
+      "fotos/08 - Agosto/Despedida de Irani.jpeg"
+    ],
+    "novembro_fernanda": [
+      "fotos/12 - Dezembro/8 - Fernanda - Titutlo de Cidadã amargosense.jpeg",
+      "fotos/12 - Dezembro/9 - Fernanda - Titutlo de Cidadã amargosense.jpeg"
+    ],
+    "dezembro_formatura_dev": [
+      "fotos/12 - Dezembro/01 - Formatura 2026.jpeg",
+      "fotos/12 - Dezembro/01 - Formatura Curso Tecnico em ADM.jpeg",
+      "fotos/12 - Dezembro/01 - Formatura Tec Desenvovimento de Sistemas tarde.jpeg",
+      "fotos/12 - Dezembro/02 - Formatura 2026.jpeg",
+      "fotos/12 - Dezembro/02 - Formatura Tec Desenvovimento de Sistemas manhã.jpeg",
+      "fotos/12 - Dezembro/03 - Formatura 2026.jpeg",
+      "fotos/12 - Dezembro/04 - Formatura 2026.jpeg",
+      "fotos/12 - Dezembro/05- Formatura 2026.jpeg"
     ]
   },
   "allPhotos": [
-    "fotos/Abril - Aniversario da Unidade/WhatsApp Image 2026-12-02 at 15.03.29 (3).jpeg",
-    "fotos/Abril - Aniversario da Unidade/WhatsApp Image 2026-12-02 at 15.03.30 (3).jpeg",
-    "fotos/Abril - Aniversario da Unidade/WhatsApp Image 2026-12-02 at 15.50.08 (1).jpeg",
-    "fotos/Abril - Aniversario da Unidade/WhatsApp Image 2026-12-02 at 15.50.08 (2).jpeg",
-    "fotos/Abril - Aniversario da Unidade/WhatsApp Image 2026-12-02 at 15.50.08.jpeg",
-    "fotos/Agosto Lilás/WhatsApp Image 2026-12-02 at 15.50.57.jpeg",
-    "fotos/Cha de Fralda de Zenaide - Outubro/WhatsApp Image 2026-12-02 at 15.03.30.jpeg",
-    "fotos/Cha de Fralda de Zenaide - Outubro/WhatsApp Image 2026-12-02 at 15.03.31 (2).jpeg",
-    "fotos/confraternização 2026 - Dezembro/WhatsApp Image 2026-12-15 at 16.21.59.jpeg",
-    "fotos/confraternização 2026 - Dezembro/WhatsApp Image 2026-12-15 at 16.22.04.jpeg",
-    "fotos/confraternização 2026 - Dezembro/WhatsApp Image 2026-12-15 at 16.22.05 (1).jpeg",
-    "fotos/confraternização 2026 - Dezembro/WhatsApp Image 2026-12-15 at 16.22.05.jpeg",
-    "fotos/confraternização 2026 - Dezembro/WhatsApp Image 2026-12-15 at 16.22.06 (1).jpeg",
-    "fotos/confraternização 2026 - Dezembro/WhatsApp Image 2026-12-15 at 16.22.06 (2).jpeg",
-    "fotos/confraternização 2026 - Dezembro/WhatsApp Image 2026-12-15 at 16.22.06.jpeg",
-    "fotos/confraternização 2026 - Dezembro/WhatsApp Image 2026-12-15 at 16.22.07 (1).jpeg",
-    "fotos/confraternização 2026 - Dezembro/WhatsApp Image 2026-12-15 at 16.22.07.jpeg",
-    "fotos/confraternização 2026 - Dezembro/WhatsApp Image 2026-12-15 at 16.22.08 (1).jpeg",
-    "fotos/confraternização 2026 - Dezembro/WhatsApp Image 2026-12-15 at 16.22.08.jpeg",
-    "fotos/confraternização 2026 - Dezembro/WhatsApp Image 2026-12-15 at 16.23.26.jpeg",
-    "fotos/confraternização 2026 - Dezembro/WhatsApp Image 2026-12-15 at 16.42.04.jpeg",
-    "fotos/Despedida de Geovana/WhatsApp Image 2026-12-02 at 15.03.29 (4).jpeg",
-    "fotos/Despedida de Irani/WhatsApp Image 2026-12-02 at 15.03.27 (1).jpeg",
-    "fotos/Fernanda - Titutlo de Cidadã amargosense - Novembro/WhatsApp Image 2026-12-15 at 16.16.18 (1).jpeg",
-    "fotos/Fernanda - Titutlo de Cidadã amargosense - Novembro/WhatsApp Image 2026-12-15 at 16.16.18.jpeg",
-    "fotos/Fevereiro Carnaval/WhatsApp Image 2026-12-02 at 15.03.26 (4).jpeg",
-    "fotos/Fevereiro Carnaval/WhatsApp Image 2026-12-02 at 15.03.26.jpeg",
-    "fotos/Fevereiro Carnaval/WhatsApp Image 2026-12-02 at 15.03.27.jpeg",
-    "fotos/Fevereiro Carnaval/WhatsApp Image 2026-12-02 at 15.03.28 (3).jpeg",
-    "fotos/Fevereiro Carnaval/WhatsApp Image 2026-12-02 at 15.03.28 (4).jpeg",
-    "fotos/Fevereiro Carnaval/WhatsApp Image 2026-12-02 at 15.03.28.jpeg",
-    "fotos/Fevereiro Carnaval/WhatsApp Image 2026-12-02 at 15.03.30 (1).jpeg",
-    "fotos/Fevereiro Carnaval/WhatsApp Image 2026-12-02 at 15.03.32 (2).jpeg",
-    "fotos/Fevereiro Carnaval/WhatsApp Image 2026-12-02 at 15.03.33 (3).jpeg",
-    "fotos/Fevereiro Carnaval/WhatsApp Image 2026-12-02 at 15.03.33 (4).jpeg",
-    "fotos/Fevereiro Carnaval/WhatsApp Image 2026-12-02 at 15.03.33 (5).jpeg",
-    "fotos/Fevereiro Carnaval/WhatsApp Image 2026-12-02 at 15.03.34 (1).jpeg",
-    "fotos/Fevereiro Carnaval/WhatsApp Image 2026-12-02 at 15.03.34 (3).jpeg",
-    "fotos/Fevereiro Carnaval/WhatsApp Image 2026-12-02 at 15.03.34.jpeg",
-    "fotos/Formatura da Turma de Desenvolvimento de Sistemas e Administração - Dezembro/WhatsApp Image 2026-12-15 at 16.16.22 (1).jpeg",
-    "fotos/Formatura da Turma de Desenvolvimento de Sistemas e Administração - Dezembro/WhatsApp Image 2026-12-15 at 16.16.22 (2).jpeg",
-    "fotos/Formatura da Turma de Desenvolvimento de Sistemas e Administração - Dezembro/WhatsApp Image 2026-12-15 at 16.16.22.jpeg",
-    "fotos/Formatura da Turma de Desenvolvimento de Sistemas e Administração - Dezembro/WhatsApp Image 2026-12-15 at 16.16.23 (1).jpeg",
-    "fotos/Formatura da Turma de Desenvolvimento de Sistemas e Administração - Dezembro/WhatsApp Image 2026-12-15 at 16.16.23 (2).jpeg",
-    "fotos/Formatura da Turma de Desenvolvimento de Sistemas e Administração - Dezembro/WhatsApp Image 2026-12-15 at 16.16.23 (3).jpeg",
-    "fotos/Formatura da Turma de Desenvolvimento de Sistemas e Administração - Dezembro/WhatsApp Image 2026-12-15 at 16.16.23.jpeg",
-    "fotos/Formatura da Turma de Desenvolvimento de Sistemas e Administração - Dezembro/WhatsApp Image 2026-12-15 at 16.16.24 (1).jpeg",
-    "fotos/Formatura da Turma de Desenvolvimento de Sistemas e Administração - Dezembro/WhatsApp Image 2026-12-15 at 16.16.24.jpeg",
-    "fotos/Formatura de RH - Maio/WhatsApp Image 2026-12-02 at 15.03.33 (1).jpeg",
-    "fotos/Junho/WhatsApp Image 2026-12-02 at 15.03.27 (3).jpeg",
-    "fotos/Maio - Carreta Taperoá/WhatsApp Image 2026-12-10 at 16.24.40.jpeg",
-    "fotos/Maio - Carreta Taperoá/WhatsApp Image 2026-12-10 at 16.44.05 (1).jpeg",
-    "fotos/Maio - Carreta Taperoá/WhatsApp Image 2026-12-10 at 16.44.05.jpeg",
-    "fotos/Maio - Carreta Taperoá/WhatsApp Image 2026-12-10 at 16.44.06 (1).jpeg",
-    "fotos/Maio - Carreta Taperoá/WhatsApp Image 2026-12-10 at 16.44.06.jpeg",
-    "fotos/Maio - Dia das Mães/WhatsApp Image 2026-12-08 at 10.04.46.jpeg",
-    "fotos/Maio - Maratona de Inovação/WhatsApp Image 2026-12-08 at 10.04.47 (1).jpeg",
-    "fotos/Março_80 anos Senac/WhatsApp Image 2026-12-02 at 15.00.37.jpeg",
-    "fotos/Março_80 anos Senac/WhatsApp Image 2026-12-02 at 15.00.38.jpeg",
-    "fotos/Março/WhatsApp Image 2026-12-02 at 15.52.19.jpeg",
-    "fotos/Moção de Aplauso - Maio/WhatsApp Image 2026-12-02 at 15.03.26 (3).jpeg",
-    "fotos/Moção de Aplauso - Maio/WhatsApp Image 2026-12-02 at 15.03.27 (2).jpeg",
-    "fotos/Moção de Aplauso - Maio/WhatsApp Image 2026-12-02 at 15.03.29 (1).jpeg",
-    "fotos/Moção de Aplauso - Maio/WhatsApp Image 2026-12-02 at 15.03.29 (2).jpeg",
-    "fotos/Moção de Aplauso - Maio/WhatsApp Image 2026-12-02 at 15.03.29.jpeg",
-    "fotos/Moção de Aplauso - Maio/WhatsApp Image 2026-12-02 at 15.03.31 (1).jpeg",
-    "fotos/Moção de Aplauso - Maio/WhatsApp Image 2026-12-02 at 15.03.31.jpeg",
-    "fotos/São João e Copa/WhatsApp Image 2026-12-02 at 15.03.26 (1).jpeg",
-    "fotos/São João e Copa/WhatsApp Image 2026-12-02 at 15.03.26 (2).jpeg",
-    "fotos/São João e Copa/WhatsApp Image 2026-12-02 at 15.46.03 (1).jpeg",
-    "fotos/São João e Copa/WhatsApp Image 2026-12-02 at 15.46.03.jpeg",
-    "fotos/Semana do Cuidado - outubro/WhatsApp Image 2026-12-02 at 15.04.01 (1).jpeg",
-    "fotos/Semana do Cuidado - outubro/WhatsApp Image 2026-12-02 at 15.04.01.jpeg",
-    "fotos/Semana do Cuidado - outubro/WhatsApp Image 2026-12-02 at 15.04.02.jpeg",
-    "fotos/Senac 80 anos - Novembro/WhatsApp Image 2026-12-02 at 15.03.32.jpeg",
-    "fotos/Setembro - Entrega de Certificado das Merendeiras/WhatsApp Image 2026-12-04 at 19.08.06 (1).jpeg",
-    "fotos/Setembro - Entrega de Certificado das Merendeiras/WhatsApp Image 2026-12-04 at 19.08.06.jpeg",
-    "fotos/Setembro - Entrega de Certificado das Merendeiras/WhatsApp Image 2026-12-04 at 19.08.07 (1).jpeg",
-    "fotos/Setembro - Entrega de Certificado das Merendeiras/WhatsApp Image 2026-12-04 at 19.08.07.jpeg",
-    "fotos/Setembro - Exposaj Cozinha Show/WhatsApp Image 2026-12-02 at 15.03.28 (1).jpeg",
-    "fotos/Setembro - Exposaj Cozinha Show/WhatsApp Image 2026-12-02 at 15.03.28 (2).jpeg",
-    "fotos/Setembro - Exposaj Cozinha Show/WhatsApp Image 2026-12-02 at 15.03.30 (2).jpeg",
-    "fotos/Setembro - Exposaj Cozinha Show/WhatsApp Image 2026-12-02 at 15.03.30 (4).jpeg",
-    "fotos/Setembro - Exposaj Cozinha Show/WhatsApp Image 2026-12-02 at 15.03.31.jpeg",
-    "fotos/Setembro - Exposaj Cozinha Show/WhatsApp Image 2026-12-02 at 15.03.32 (4).jpeg"
+    "fotos/02 - Fevereiro Carnaval/WhatsApp Image 2026-12-02 at 15.03.26 (4).jpeg",
+    "fotos/02 - Fevereiro Carnaval/WhatsApp Image 2026-12-02 at 15.03.28 (3).jpeg",
+    "fotos/02 - Fevereiro Carnaval/WhatsApp Image 2026-12-02 at 15.03.28.jpeg",
+    "fotos/02 - Fevereiro Carnaval/WhatsApp Image 2026-12-02 at 15.03.30 (1).jpeg",
+    "fotos/02 - Fevereiro Carnaval/WhatsApp Image 2026-12-02 at 15.03.32 (2).jpeg",
+    "fotos/02 - Fevereiro Carnaval/WhatsApp Image 2026-12-02 at 15.03.33 (3).jpeg",
+    "fotos/02 - Fevereiro Carnaval/WhatsApp Image 2026-12-02 at 15.03.33 (4).jpeg",
+    "fotos/02 - Fevereiro Carnaval/WhatsApp Image 2026-12-02 at 15.03.33 (5).jpeg",
+    "fotos/02 - Fevereiro Carnaval/WhatsApp Image 2026-12-02 at 15.03.34 (1).jpeg",
+    "fotos/02 - Fevereiro Carnaval/WhatsApp Image 2026-12-02 at 15.03.34 (3).jpeg",
+    "fotos/03 -Março/01 - Jornada Pedagógica  2026.jpeg",
+    "fotos/03 -Março/02 - Jornada Pedagógica.jpeg",
+    "fotos/03 -Março/03 - Visita de Jaquison Beu.jpeg",
+    "fotos/03 -Março/1 - Carreta Taperoá.jpeg",
+    "fotos/03 -Março/7- Carreta Taperoá.jpeg",
+    "fotos/03 -Março/9- Carreta Taperoá.jpeg",
+    "fotos/03 -Março/10- Carreta Taperoá.jpeg",
+    "fotos/04 - Abril/01 -Aniversario da CEPSAJ- Alto Santo Antônio.jpeg",
+    "fotos/04 - Abril/02 -Aniversario da Unidade - Alto Santo Antônio.jpeg",
+    "fotos/04 - Abril/03 -Aniversario da Unidade - Alto Santo Antônio - Ação de rua.jpeg",
+    "fotos/04 - Abril/4 - EJA SENAC.jpeg",
+    "fotos/04 - Abril/5 - EJA SENAC.jpeg",
+    "fotos/04 - Abril/6 - EJA SENAC.jpeg",
+    "fotos/05-Maio/0 - Dia das Mães.jpeg",
+    "fotos/05-Maio/1-  Moção de Aplauso.jpeg",
+    "fotos/05-Maio/2 - Moção de Aplauso.jpeg",
+    "fotos/05-Maio/3 - Moção de Aplauso.jpeg",
+    "fotos/05-Maio/4 -Moção de Aplauso.jpeg",
+    "fotos/05-Maio/5 - Moção de Aplauso.jpeg",
+    "fotos/05-Maio/02 - Maratona de Inovação.jpeg",
+    "fotos/05-Maio/6 - Formatura de RH.jpeg",
+    "fotos/05-Maio/50 - Anivesario da cidade.jpeg",
+    "fotos/05-Maio/68 - Prémio Melhores do Ano.jpeg",
+    "fotos/05-Maio/69 - Semana S.jpeg",
+    "fotos/05-Maio/70 - Semana S.jpeg",
+    "fotos/05-Maio/71 - SEMANA S.jpeg",
+    "fotos/05-Maio/72- SEMANA S.jpeg",
+    "fotos/05-Maio/73 - Ação CONEXO sala do Empreendedor.jpeg",
+    "fotos/05-Maio/74 - Ação CONEXO Sala do empreendedor.jpeg",
+    "fotos/05-Maio/75 - Corrida SESC.jpeg",
+    "fotos/05-Maio/79 - Carreta Castro Alves.jpeg",
+    "fotos/05-Maio/80 - Carreta Castro Alves - SENAC.jpeg",
+    "fotos/05-Maio/81 - Carreta Castro Alves - SENAC.jpeg",
+    "fotos/05-Maio/82 - Carreta Castro Alves - SENAC.jpeg",
+    "fotos/05-Maio/83 - Carreta Castro Alves - SENAC.jpeg",
+    "fotos/05-Maio/84 - Carreta Castro Alves - SENAC.jpeg",
+    "fotos/06 -Junho/WhatsApp Image 2026-12-02 at 15.03.26 (1).jpeg",
+    "fotos/06 -Junho/WhatsApp Image 2026-12-02 at 15.03.26 (2).jpeg",
+    "fotos/06 -Junho/WhatsApp Image 2026-12-02 at 15.46.03 (1).jpeg",
+    "fotos/08 - Agosto/Agosto Lilas.jpeg",
+    "fotos/08 - Agosto/Despedida de Geovana.jpeg",
+    "fotos/08 - Agosto/Despedida de Irani.jpeg",
+    "fotos/09 - Setembro/1 - Exposaj.jpeg",
+    "fotos/09 - Setembro/2 -Exposaj 2026.jpeg",
+    "fotos/09 - Setembro/3 - Exposaj.jpeg",
+    "fotos/09 - Setembro/4 - Visita a Exposaj.jpeg",
+    "fotos/09 - Setembro/5 - Entrega de Certificado das Merendeiras.jpeg",
+    "fotos/09 - Setembro/6 - Entrega de Certificado das Merendeiras.jpeg",
+    "fotos/09 - Setembro/7 - Entrega de Certificado das Merendeiras.jpeg",
+    "fotos/09 - Setembro/8 -Entrega de Certificado das Merendeiras.jpeg",
+    "fotos/10 - Outubro/1 -semana do Cuidado.jpeg",
+    "fotos/10 - Outubro/2 - Semana do cuidado.jpeg",
+    "fotos/10 - Outubro/3 - Semana do Cuidado.jpeg",
+    "fotos/10 - Outubro/4- Cha de Fralda de Zenaide.jpeg",
+    "fotos/10 - Outubro/5 - Cha de Fralda de Zenaide.jpeg",
+    "fotos/10 - Outubro/6 - Mostra SENAC.jpeg",
+    "fotos/10 - Outubro/7 - Mostra SENAC .jpeg",
+    "fotos/10 - Outubro/8 - Mostra SENAC.jpeg",
+    "fotos/10 - Outubro/04- Equipe 80 anos SENAC.jpeg",
+    "fotos/11 - Novembro/1- 80 anos SENAC.jpeg",
+    "fotos/11 - Novembro/2 - Entrega de certificados convênio Valença.jpeg",
+    "fotos/11 - Novembro/3 - Entrega de certificados convênio Valença.jpeg",
+    "fotos/12 - Dezembro/01 - Formatura 2026.jpeg",
+    "fotos/12 - Dezembro/01 - Formatura Curso Tecnico em ADM.jpeg",
+    "fotos/12 - Dezembro/01 - Formatura Tec Desenvovimento de Sistemas tarde.jpeg",
+    "fotos/12 - Dezembro/02 - Formatura 2026.jpeg",
+    "fotos/12 - Dezembro/02 - Formatura Tec Desenvovimento de Sistemas manhã.jpeg",
+    "fotos/12 - Dezembro/03 - Formatura 2026.jpeg",
+    "fotos/12 - Dezembro/04 - Formatura 2026.jpeg",
+    "fotos/12 - Dezembro/05- Formatura 2026.jpeg",
+    "fotos/12 - Dezembro/1 - Confraternização SENAC SAJ.jpeg",
+    "fotos/12 - Dezembro/2 - Confraternização SENAC SAJ.jpeg",
+    "fotos/12 - Dezembro/3 - confraternização SENAC SAJ.jpeg",
+    "fotos/12 - Dezembro/4 -Confraternização SENAC SAJ.jpeg",
+    "fotos/12 - Dezembro/5- Confraternização SENAC SAJ.jpeg",
+    "fotos/12 - Dezembro/6 -Confraternização SENAC SAJ.jpeg",
+    "fotos/12 - Dezembro/8 - Confraternização SENAC SAJ.jpeg",
+    "fotos/12 - Dezembro/WhatsApp Image 2026-12-15 at 16.22.06 (2).jpeg",
+    "fotos/12 - Dezembro/WhatsApp Image 2026-12-15 at 16.22.06.jpeg",
+    "fotos/12 - Dezembro/WhatsApp Image 2026-12-15 at 16.22.07 (1).jpeg",
+    "fotos/12 - Dezembro/WhatsApp Image 2026-12-15 at 16.22.07.jpeg",
+    "fotos/12 - Dezembro/WhatsApp Image 2026-12-15 at 16.22.08 (1).jpeg",
+    "fotos/12 - Dezembro/WhatsApp Image 2026-12-15 at 16.22.08.jpeg",
+    "fotos/12 - Dezembro/8 - Fernanda - Titutlo de Cidadã amargosense.jpeg",
+    "fotos/12 - Dezembro/9 - Fernanda - Titutlo de Cidadã amargosense.jpeg"
   ],
   "audio": {
     "trilha": {

@@ -32,6 +32,7 @@ import { Cena12EncerramentoV2 } from './v2/scenes/Cena12EncerramentoV2';
 import { SCENE_DURATIONS_V3, TOTAL_DURATION_FRAMES_V3, VideoRootV3 } from './v3/VideoRootV3';
 import { TOTAL_DURATION_FRAMES_V4, VideoRootV4 } from './v4/VideoRootV4';
 import { TOTAL_DURATION_FRAMES_V5, VideoRootV5 } from './v5/VideoRootV5';
+import { TOTAL_DURATION_FRAMES_V6, VideoRootV6 } from './v6/VideoRootV6';
 import { V3Cena01Abertura } from './v3/scenes/V3Cena01Abertura';
 import { V3Cena02Fevereiro } from './v3/scenes/V3Cena02Fevereiro';
 import { V3Cena03MarcoAbril } from './v3/scenes/V3Cena03MarcoAbril';
@@ -48,7 +49,17 @@ import { V3Cena12Encerramento } from './v3/scenes/V3Cena12Encerramento';
 export const RemotionRoot: React.FC = () => {
   return (
     <>
-      {/* Nova Versão 05: 8 Trilhas Caricatas/Sitcom por Mês + Elenco 100% Completo */}
+      {/* Versão 06 FINAL: todas as 95 fotos em ordem cronológica por mês/evento */}
+      <Composition
+        id="Video-06"
+        component={VideoRootV6}
+        durationInFrames={TOTAL_DURATION_FRAMES_V6}
+        fps={30}
+        width={1920}
+        height={1080}
+      />
+
+      {/* Versão 05: 8 Trilhas Caricatas/Sitcom por Mês + Elenco 100% Completo */}
       <Composition
         id="Video-05"
         component={VideoRootV5}
